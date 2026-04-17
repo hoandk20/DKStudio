@@ -1,0 +1,25 @@
+{
+  "name": "DK Studio",
+  "short_name": "DK Studio",
+  "description": "Thiết kế website chuẩn SEO, load nhanh, tối ưu chuyển đổi.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0a1128",
+  "lang": "vi-VN",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "970x970",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "logo.webp",
+      "sizes": "970x970",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}

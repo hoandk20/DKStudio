@@ -262,6 +262,7 @@ h3 {
 }
 
 .service-card p,
+.audience-grid p,
 .process-list p,
 .check-list {
   margin: 0;
@@ -301,6 +302,36 @@ h3 {
   font-weight: 700;
 }
 
+.audience {
+  background: #ffffff;
+}
+
+.audience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.audience-grid article {
+  min-height: 210px;
+  padding: 26px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--soft);
+}
+
+.audience-grid article:nth-child(1) {
+  border-left: 6px solid var(--green);
+}
+
+.audience-grid article:nth-child(2) {
+  border-left: 6px solid var(--coral);
+}
+
+.audience-grid article:nth-child(3) {
+  border-left: 6px solid var(--gold);
+}
+
 .process-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -329,6 +360,40 @@ h3 {
   display: block;
   margin-bottom: 10px;
   font-size: 20px;
+}
+
+.faq {
+  padding-top: 0;
+}
+
+.faq-list {
+  display: grid;
+  gap: 14px;
+}
+
+.faq-list details {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #ffffff;
+}
+
+.faq-list summary {
+  cursor: pointer;
+  padding: 20px 22px;
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 900;
+  list-style-position: outside;
+}
+
+.faq-list details[open] summary {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-list p {
+  margin: 0;
+  padding: 18px 22px 22px;
+  color: var(--muted);
 }
 
 .contact {
@@ -394,6 +459,7 @@ h3 {
   .intro,
   .service-grid,
   .seo-block,
+  .audience-grid,
   .process-list,
   .contact {
     grid-template-columns: 1fr;
